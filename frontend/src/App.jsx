@@ -5,6 +5,7 @@ import { LoginPage, RegisterPage } from './pages/AuthPages'
 import HomePage from './pages/HomePage'
 import NotFound from './pages/NotFound'
 import ProfilePage from './pages/ProfilePage'
+import SetupPage from './pages/SetupPage'
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
       <Route element={<RequireAuth />}>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
+          <Route path="setup" element={<SetupPage />} />
           <Route path="profile" element={<ProfilePage />} />
           <Route path="*" element={<NotFound />} />
         </Route>

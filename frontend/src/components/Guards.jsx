@@ -18,5 +18,7 @@ export function RequireAdmin() {
 export function GuestOnly() {
   const { user, loading } = useAuth()
   if (loading) return <div className="grid min-h-screen place-items-center"><Loading /></div>
-  return user ? <Navigate to="/" replace /> : <Outlet />
+  const { pathname } = useLocation()
+  // A fresh registration goes straight to setup; a returning sign-in goes to the dashboard.
+  return user ? <Navigate to={pathname === '/register' ? '/setup' : '/'} replace /> : <Outlet />
 }
