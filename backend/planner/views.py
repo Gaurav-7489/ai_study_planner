@@ -125,3 +125,76 @@ class AdminTemplateViewSet(viewsets.ModelViewSet):
 
     def perform_create(self, serializer):
         serializer.save(created_by=self.request.user)
+
+
+# ----------------------------------------------------------------- planner
+from rest_framework.views import APIView  # noqa: E402
+
+from . import planning  # noqa: E402
+from .models import PlanSummary, StudySession  # noqa: E402
+from .serializers import StudySessionSerializer  # noqa: E402
+from .timeutil import local_today  # noqa: E402
+
+
+class StudySessionViewSet(mixins.ListModelMixin, mixins.RetrieveModelMixin, viewsets.GenericViewSet):
+    """The student's own sessions. Filters: date, date_from, date_to, status, kind, topic."""
+
+    serializer_class = StudySessionSerializer
+    queryset = StudySession.objects.select_related("topic", "topic__subject")
+
+    def get_queryset(self):
+        qs = super().get_queryset().filter(user=self.request.user)
+        p = self.request.query_params
+        for param, lookup in (("date", "date"), ("date_from", "date__gte"), ("date_to", "date__lte"),
+                              ("status", "status"), ("kind", "kind"), ("topic", "topic_id")):
+            if p.get(param):
+                qs = qs.filter(**{lookup: p[param]})
+        return qs
+
+    @action(detail=True, methods=["post"])
+    def complete(self, request, pk=None):
+        session, changed = planning.complete_session(request.user, pk)
+        session = self.get_queryset().get(pk=session.pk)
+        return Response({"session": self.get_serializer(session).data, "changed": changed})
+
+    @action(detail=True, methods=["post"])
+    def skip(self, request, pk=None):
+        session, plan = planning.skip_session(request.user, pk)
+        session = self.get_queryset().get(pk=session.pk)
+        return Response({"session": self.get_serializer(session).data, "replanned": plan is not None, "plan": plan})
+
+
+class PlanGenerateView(APIView):
+    """Regenerate all *future* planned sessions. Safe to call repeatedly."""
+
+    def post(self, request):
+        return Response(planning.generate_plan(request.user))
+
+
+class PlanSummaryView(APIView):
+    def get(self, request):
+        ps = PlanSummary.objects.filter(user=request.user).first()
+        if ps is None:
+            return Response({"generated_at": None, "summary": None})
+        return Response({"generated_at": ps.generated_at, "generation_count": ps.generation_count, "summary": ps.data})
+
+
+class PlanTodayView(APIView):
+    """Today's task list. Opening it reconciles missed sessions (no scheduler needed for the demo)."""
+
+    def get(self, request):
+        today = local_today(request.user)
+        recon = planning.reconcile_missed(request.user, today)
+        sessions = StudySession.objects.filter(user=request.user, date=today).select_related("topic", "topic__subject") \
+            .order_by("kind", "id")
+        ps = PlanSummary.objects.filter(user=request.user).first()
+        data = StudySessionSerializer(sessions, many=True).data
+        return Response({
+            "date": today.isoformat(), "timezone": request.user.timezone,
+            "reconciled": {"missed_sessions": recon["missed_sessions"], "replanned": recon["replanned"]},
+            "sessions": data,
+            "planned_minutes": sum(s["minutes"] for s in data),
+            "completed_minutes": sum(s["minutes"] for s in data if s["status"] == "completed"),
+            "has_plan": ps is not None,
+            "summary": ps.data if ps else None,
+        })
