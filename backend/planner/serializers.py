@@ -188,7 +188,7 @@ class SubjectTemplateWriteSerializer(SubjectTemplateSerializer):
     def create(self, validated_data):
         topics = validated_data.pop("topics", [])
         template = SubjectTemplate.objects.create(**validated_data)
-        TemplateTopic.objects.bulk_create([TemplateTopic(template=template, position=i, **t) for i, t in enumerate(topics)])
+        TemplateTopic.objects.bulk_create([TemplateTopic(**{**t, "template": template, "position": i}) for i, t in enumerate(topics)])
         return template
 
     @transaction.atomic
@@ -199,7 +199,7 @@ class SubjectTemplateWriteSerializer(SubjectTemplateSerializer):
         instance.save()
         if topics is not None:
             instance.topics.all().delete()
-            TemplateTopic.objects.bulk_create([TemplateTopic(template=instance, position=i, **t) for i, t in enumerate(topics)])
+            TemplateTopic.objects.bulk_create([TemplateTopic(**{**t, "template": instance, "position": i}) for i, t in enumerate(topics)])
         return instance
 
 

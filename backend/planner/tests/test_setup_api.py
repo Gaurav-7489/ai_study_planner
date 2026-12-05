@@ -154,3 +154,25 @@ class CrossStudentIsolationTests(TestCase):
     def test_student_cannot_touch_admin_templates(self):
         self.assertEqual(self.ca.get("/api/admin/templates/").status_code, 403)
         self.assertEqual(self.ca.post("/api/admin/templates/", {"name": "x"}, format="json").status_code, 403)
+
+
+class AdminTemplateTests(TestCase):
+    def setUp(self):
+        self.admin = make_user("adm@example.com", role="admin")
+        self.ca = auth_client(self.admin)
+
+    def test_admin_template_crud_with_topics(self):
+        body = {"name": "Web Tech", "description": "d", "color": "#112233", "is_active": True,
+                "topics": [{"name": "HTML", "difficulty": 2, "estimated_minutes": 60, "position": 9},
+                           {"name": "CSS", "difficulty": 3, "estimated_minutes": 90}]}
+        r = self.ca.post("/api/admin/templates/", body, format="json")
+        self.assertEqual(r.status_code, 201, r.content)
+        self.assertEqual([t["name"] for t in r.data["topics"]], ["HTML", "CSS"])  # positions are server-assigned
+        tid = r.data["id"]
+        r = self.ca.put(f"/api/admin/templates/{tid}/", {**body, "topics": [{"name": "JS", "difficulty": 4, "estimated_minutes": 120}]}, format="json")
+        self.assertEqual(r.status_code, 200, r.content)
+        self.assertEqual([t["name"] for t in r.data["topics"]], ["JS"])
+        dup = {**body, "name": "Dup", "topics": [{"name": "A", "difficulty": 1, "estimated_minutes": 10}, {"name": "a", "difficulty": 1, "estimated_minutes": 10}]}
+        self.assertEqual(self.ca.post("/api/admin/templates/", dup, format="json").status_code, 400)
+        self.assertEqual(self.ca.delete(f"/api/admin/templates/{tid}/").status_code, 204)
+        self.assertFalse(SubjectTemplate.objects.exists())

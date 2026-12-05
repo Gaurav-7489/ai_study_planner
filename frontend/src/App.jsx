@@ -1,8 +1,9 @@
 import { Route, Routes } from 'react-router-dom'
-import { GuestOnly, RequireAuth } from './components/Guards'
+import { GuestOnly, RequireAdmin, RequireAuth } from './components/Guards'
 import Layout from './components/Layout'
 import { LoginPage, RegisterPage } from './pages/AuthPages'
-import HomePage from './pages/HomePage'
+import AdminPage from './pages/AdminPage'
+import DashboardPage from './pages/DashboardPage'
 import NotFound from './pages/NotFound'
 import PlannerPage from './pages/PlannerPage'
 import QuizzesPage from './pages/QuizzesPage'
@@ -18,10 +19,13 @@ export default function App() {
       </Route>
       <Route element={<RequireAuth />}>
         <Route element={<Layout />}>
-          <Route index element={<HomePage />} />
+          <Route index element={<DashboardPage />} />
           <Route path="setup" element={<SetupPage />} />
           <Route path="planner" element={<PlannerPage />} />
           <Route path="quizzes" element={<QuizzesPage />} />
+          <Route element={<RequireAdmin />}>
+            <Route path="admin" element={<AdminPage />} />
+          </Route>
           <Route path="profile" element={<ProfilePage />} />
           <Route path="*" element={<NotFound />} />
         </Route>
