@@ -9,6 +9,7 @@ urlpatterns = [
     path("api/auth/", include("accounts.urls")),
     path("api/admin/", include("accounts.admin_urls")),
     path("api/admin/", include("planner.admin_urls")),
+    path("api/admin/", include("quizzes.admin_urls")),
     path("api/", include("planner.urls")),
     path("api/", include("quizzes.urls")),
     path("api/", include("analytics.urls")),

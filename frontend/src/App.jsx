@@ -5,6 +5,7 @@ import { LoginPage, RegisterPage } from './pages/AuthPages'
 import HomePage from './pages/HomePage'
 import NotFound from './pages/NotFound'
 import PlannerPage from './pages/PlannerPage'
+import QuizzesPage from './pages/QuizzesPage'
 import ProfilePage from './pages/ProfilePage'
 import SetupPage from './pages/SetupPage'
 
@@ -20,6 +21,7 @@ export default function App() {
           <Route index element={<HomePage />} />
           <Route path="setup" element={<SetupPage />} />
           <Route path="planner" element={<PlannerPage />} />
+          <Route path="quizzes" element={<QuizzesPage />} />
           <Route path="profile" element={<ProfilePage />} />
           <Route path="*" element={<NotFound />} />
         </Route>
