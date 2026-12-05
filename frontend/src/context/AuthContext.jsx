@@ -1,13 +1,14 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import api, { tokenStore } from '../lib/api'
+import api, { tokenStore, setDemoMode } from '../lib/api'
+import { demoUser, isDemo } from '../lib/demo'
 
 const AuthContext = createContext(null)
 
 export function AuthProvider({ children }) {
-  const [user, setUser] = useState(null)
-  const [loading, setLoading] = useState(Boolean(tokenStore.get()))
+  const [user, setUser] = useState(isDemo() ? demoUser : null)
+  const [loading, setLoading] = useState(Boolean(tokenStore.get()) && !isDemo())
 
-  const clear = useCallback(() => { tokenStore.clear(); setUser(null) }, [])
+  const clear = useCallback(() => { tokenStore.clear(); setDemoMode(false); setUser(null) }, [])
 
   useEffect(() => {
     const onForcedLogout = () => setUser(null)
@@ -16,7 +17,7 @@ export function AuthProvider({ children }) {
   }, [])
 
   useEffect(() => {
-    if (!tokenStore.get()) return
+    if (!tokenStore.get() || isDemo()) return
     api.get('/auth/profile/').then(({ data }) => setUser(data)).catch(() => clear()).finally(() => setLoading(false))
   }, [clear])
 
@@ -26,6 +27,7 @@ export function AuthProvider({ children }) {
     user, loading, isAdmin: user?.role === 'admin',
     login: async (email, password) => accept((await api.post('/auth/login/', { email, password }, { skipAuth: true })).data),
     register: async (payload) => accept((await api.post('/auth/register/', payload, { skipAuth: true })).data),
+    startDemo: () => { tokenStore.clear(); setDemoMode(true); setUser(demoUser) },
     updateProfile: async (payload) => { const { data } = await api.patch('/auth/profile/', payload); setUser(data); return data },
     logout: async () => {
       const tokens = tokenStore.get()

@@ -1,6 +1,7 @@
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useEffect, useState } from 'react'
-import { NavLink, Outlet } from 'react-router-dom'
+import { Link, NavLink, Outlet } from 'react-router-dom'
+import { isDemo } from '../lib/demo'
 import { useAuth } from '../context/AuthContext'
 import { cx } from './ui'
 import { PageTransition, SmoothScroll } from './MotionKit'
@@ -114,7 +115,12 @@ export default function Layout() {
       </AnimatePresence>
 
       <main id="main" className="min-w-0 flex-1 px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
-        <div className="mx-auto max-w-6xl"><PageTransition><Outlet /></PageTransition></div>
+        <div className="mx-auto max-w-6xl">
+          {isDemo() && (
+            <p role="status" className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">
+              Demo preview: sample data, read-only. <Link to="/register" onClick={logout} className="font-semibold underline">Create an account</Link> to plan your own study.
+            </p>
+          )}<PageTransition><Outlet /></PageTransition></div>
       </main>
     </div>
   )

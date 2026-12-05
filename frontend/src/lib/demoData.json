@@ -1,0 +1,1635 @@
+{
+ "user": {
+  "id": 13,
+  "email": "demo.student@example.com",
+  "first_name": "Demo",
+  "last_name": "Student",
+  "full_name": "Demo Student",
+  "role": "student",
+  "timezone": "Asia/Kolkata",
+  "reminders_enabled": true,
+  "date_joined": "2026-12-05T08:15:33.347397Z"
+ },
+ "dashboard": {
+  "today": "2026-12-05",
+  "has_data": true,
+  "completion_percent": 0.0,
+  "covered_minutes": 0,
+  "total_estimated_minutes": 2130,
+  "streak_days": 0,
+  "total_completed_hours": 0.0,
+  "weekly_hours": [
+   {
+    "week_start": "2026-10-12",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-10-19",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-10-26",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-11-02",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-11-09",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-11-16",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-11-23",
+    "hours": 0.0,
+    "minutes": 0
+   },
+   {
+    "week_start": "2026-11-30",
+    "hours": 0.0,
+    "minutes": 0
+   }
+  ],
+  "quiz_trend": [],
+  "average_quiz_score": null,
+  "mastery": [
+   {
+    "topic_id": 85,
+    "topic": "Arrays and Linked Lists",
+    "subject": "Data Structures",
+    "color": "#4f46e5",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 86,
+    "topic": "Stacks and Queues",
+    "subject": "Data Structures",
+    "color": "#4f46e5",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 87,
+    "topic": "Trees and Binary Search Trees",
+    "subject": "Data Structures",
+    "color": "#4f46e5",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 88,
+    "topic": "Graphs and Traversals",
+    "subject": "Data Structures",
+    "color": "#4f46e5",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 89,
+    "topic": "Sorting Algorithms",
+    "subject": "Data Structures",
+    "color": "#4f46e5",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 90,
+    "topic": "ER Modelling",
+    "subject": "Database Management",
+    "color": "#0ea5e9",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 91,
+    "topic": "Relational Algebra",
+    "subject": "Database Management",
+    "color": "#0ea5e9",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 92,
+    "topic": "SQL Queries and Joins",
+    "subject": "Database Management",
+    "color": "#0ea5e9",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 93,
+    "topic": "Normalisation",
+    "subject": "Database Management",
+    "color": "#0ea5e9",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 94,
+    "topic": "Transactions and ACID",
+    "subject": "Database Management",
+    "color": "#0ea5e9",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 95,
+    "topic": "Processes and Threads",
+    "subject": "Operating Systems",
+    "color": "#059669",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 96,
+    "topic": "CPU Scheduling",
+    "subject": "Operating Systems",
+    "color": "#059669",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 97,
+    "topic": "Deadlocks",
+    "subject": "Operating Systems",
+    "color": "#059669",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 98,
+    "topic": "Memory Management and Paging",
+    "subject": "Operating Systems",
+    "color": "#059669",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 99,
+    "topic": "File Systems",
+    "subject": "Operating Systems",
+    "color": "#059669",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 100,
+    "topic": "OSI and TCP/IP Models",
+    "subject": "Computer Networks",
+    "color": "#d97706",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 101,
+    "topic": "IP Addressing and Subnetting",
+    "subject": "Computer Networks",
+    "color": "#d97706",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 102,
+    "topic": "Transport Layer: TCP and UDP",
+    "subject": "Computer Networks",
+    "color": "#d97706",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 103,
+    "topic": "Routing Algorithms",
+    "subject": "Computer Networks",
+    "color": "#d97706",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   },
+   {
+    "topic_id": 104,
+    "topic": "Application Layer: HTTP and DNS",
+    "subject": "Computer Networks",
+    "color": "#d97706",
+    "mastery": null,
+    "boost": 0,
+    "attempts": 0
+   }
+  ],
+  "upcoming_exams": [
+   {
+    "subject": "Data Structures",
+    "color": "#4f46e5",
+    "date": "2026-12-26",
+    "days_remaining": 21
+   },
+   {
+    "subject": "Database Management",
+    "color": "#0ea5e9",
+    "date": "2027-01-02",
+    "days_remaining": 28
+   },
+   {
+    "subject": "Operating Systems",
+    "color": "#059669",
+    "date": "2027-01-09",
+    "days_remaining": 35
+   },
+   {
+    "subject": "Computer Networks",
+    "color": "#d97706",
+    "date": "2027-01-16",
+    "days_remaining": 42
+   }
+  ],
+  "today_tasks": {
+   "total": 2,
+   "completed": 0
+  }
+ },
+ "today": {
+  "date": "2026-12-05",
+  "timezone": "Asia/Kolkata",
+  "reconciled": {
+   "missed_sessions": 0,
+   "replanned": false
+  },
+  "sessions": [
+   {
+    "id": 393,
+    "topic": 88,
+    "topic_name": "Graphs and Traversals",
+    "subject_id": 29,
+    "subject_name": "Data Structures",
+    "subject_color": "#4f46e5",
+    "date": "2026-12-05",
+    "minutes": 90,
+    "kind": "study",
+    "status": "planned",
+    "skip_source": "",
+    "completed_at": null
+   },
+   {
+    "id": 394,
+    "topic": 97,
+    "topic_name": "Deadlocks",
+    "subject_id": 31,
+    "subject_name": "Operating Systems",
+    "subject_color": "#059669",
+    "date": "2026-12-05",
+    "minutes": 90,
+    "kind": "study",
+    "status": "planned",
+    "skip_source": "",
+    "completed_at": null
+   }
+  ],
+  "planned_minutes": 180,
+  "completed_minutes": 0,
+  "has_plan": true,
+  "summary": {
+   "has_shortfall": false,
+   "total_capacity_minutes": 5760,
+   "total_scheduled_minutes": 2130,
+   "total_unscheduled_minutes": 0,
+   "total_revision_missing_minutes": 0,
+   "warnings": [],
+   "subjects": [
+    {
+     "subject_id": 29,
+     "name": "Data Structures",
+     "exam_date": "2026-12-26",
+     "required_minutes": 600,
+     "scheduled_minutes": 600,
+     "unscheduled_minutes": 0,
+     "revision_target": 120,
+     "revision_scheduled": 120,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    },
+    {
+     "subject_id": 30,
+     "name": "Database Management",
+     "exam_date": "2027-01-02",
+     "required_minutes": 525,
+     "scheduled_minutes": 525,
+     "unscheduled_minutes": 0,
+     "revision_target": 105,
+     "revision_scheduled": 105,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    },
+    {
+     "subject_id": 31,
+     "name": "Operating Systems",
+     "exam_date": "2027-01-09",
+     "required_minutes": 510,
+     "scheduled_minutes": 510,
+     "unscheduled_minutes": 0,
+     "revision_target": 100,
+     "revision_scheduled": 100,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    },
+    {
+     "subject_id": 32,
+     "name": "Computer Networks",
+     "exam_date": "2027-01-16",
+     "required_minutes": 495,
+     "scheduled_minutes": 495,
+     "unscheduled_minutes": 0,
+     "revision_target": 100,
+     "revision_scheduled": 100,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    }
+   ],
+   "generated_for": "2026-12-05",
+   "sessions_created": 56,
+   "sessions_kept": 0,
+   "sessions_removed": 0,
+   "changed": true
+  }
+ },
+ "summary": {
+  "generated_at": "2026-12-05T08:15:33.565785Z",
+  "generation_count": 1,
+  "summary": {
+   "has_shortfall": false,
+   "total_capacity_minutes": 5760,
+   "total_scheduled_minutes": 2130,
+   "total_unscheduled_minutes": 0,
+   "total_revision_missing_minutes": 0,
+   "warnings": [],
+   "subjects": [
+    {
+     "subject_id": 29,
+     "name": "Data Structures",
+     "exam_date": "2026-12-26",
+     "required_minutes": 600,
+     "scheduled_minutes": 600,
+     "unscheduled_minutes": 0,
+     "revision_target": 120,
+     "revision_scheduled": 120,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    },
+    {
+     "subject_id": 30,
+     "name": "Database Management",
+     "exam_date": "2027-01-02",
+     "required_minutes": 525,
+     "scheduled_minutes": 525,
+     "unscheduled_minutes": 0,
+     "revision_target": 105,
+     "revision_scheduled": 105,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    },
+    {
+     "subject_id": 31,
+     "name": "Operating Systems",
+     "exam_date": "2027-01-09",
+     "required_minutes": 510,
+     "scheduled_minutes": 510,
+     "unscheduled_minutes": 0,
+     "revision_target": 100,
+     "revision_scheduled": 100,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    },
+    {
+     "subject_id": 32,
+     "name": "Computer Networks",
+     "exam_date": "2027-01-16",
+     "required_minutes": 495,
+     "scheduled_minutes": 495,
+     "unscheduled_minutes": 0,
+     "revision_target": 100,
+     "revision_scheduled": 100,
+     "revision_missing": 0,
+     "reason": null,
+     "topics": []
+    }
+   ],
+   "generated_for": "2026-12-05",
+   "sessions_created": 56,
+   "sessions_kept": 0,
+   "sessions_removed": 0,
+   "changed": true
+  }
+ },
+ "subjects": [
+  {
+   "id": 32,
+   "name": "Computer Networks",
+   "color": "#d97706",
+   "description": "",
+   "topics": [
+    {
+     "id": 100,
+     "name": "OSI and TCP/IP Models",
+     "difficulty": 2,
+     "estimated_minutes": 75,
+     "notes": "OSI model: a seven-layer reference model for network communication\nTCP/IP model: a four-layer practical model used on the internet",
+     "position": 0
+    },
+    {
+     "id": 101,
+     "name": "IP Addressing and Subnetting",
+     "difficulty": 5,
+     "estimated_minutes": 150,
+     "notes": "IPv4: a 32-bit address written as four decimal octets\nSubnet mask: separates the network part from the host part of an address",
+     "position": 1
+    },
+    {
+     "id": 102,
+     "name": "Transport Layer: TCP and UDP",
+     "difficulty": 3,
+     "estimated_minutes": 90,
+     "notes": "TCP: reliable, connection-oriented, ordered delivery\nUDP: connectionless, low-overhead and unreliable delivery",
+     "position": 2
+    },
+    {
+     "id": 103,
+     "name": "Routing Algorithms",
+     "difficulty": 4,
+     "estimated_minutes": 120,
+     "notes": "Distance vector: routers share their routing tables with neighbours\nLink state: every router learns the full topology and runs Dijkstra",
+     "position": 3
+    },
+    {
+     "id": 104,
+     "name": "Application Layer: HTTP and DNS",
+     "difficulty": 2,
+     "estimated_minutes": 60,
+     "notes": "DNS: translates domain names into IP addresses\nHTTP: the request-response protocol of the web",
+     "position": 4
+    }
+   ],
+   "exam": {
+    "id": 32,
+    "subject": 32,
+    "date": "2027-01-16",
+    "notes": "Demo exam",
+    "days_remaining": 42
+   },
+   "total_minutes": 495,
+   "created_at": "2026-12-05T08:15:33.544753Z"
+  },
+  {
+   "id": 29,
+   "name": "Data Structures",
+   "color": "#4f46e5",
+   "description": "",
+   "topics": [
+    {
+     "id": 85,
+     "name": "Arrays and Linked Lists",
+     "difficulty": 2,
+     "estimated_minutes": 90,
+     "notes": "Array: a fixed-size collection of elements stored in contiguous memory\nLinked list: a sequence of nodes where each node points to the next",
+     "position": 0
+    },
+    {
+     "id": 86,
+     "name": "Stacks and Queues",
+     "difficulty": 3,
+     "estimated_minutes": 90,
+     "notes": "Stack: a last-in first-out (LIFO) structure\nQueue: a first-in first-out (FIFO) structure",
+     "position": 1
+    },
+    {
+     "id": 87,
+     "name": "Trees and Binary Search Trees",
+     "difficulty": 4,
+     "estimated_minutes": 150,
+     "notes": "Binary tree: a tree in which every node has at most two children\nBST: a binary tree where left child < node < right child",
+     "position": 2
+    },
+    {
+     "id": 88,
+     "name": "Graphs and Traversals",
+     "difficulty": 5,
+     "estimated_minutes": 150,
+     "notes": "BFS: visits vertices level by level using a queue\nDFS: explores as deep as possible using a stack or recursion",
+     "position": 3
+    },
+    {
+     "id": 89,
+     "name": "Sorting Algorithms",
+     "difficulty": 3,
+     "estimated_minutes": 120,
+     "notes": "Merge sort: divide and conquer with O(n log n) time\nBubble sort: repeatedly swaps adjacent out-of-order elements with O(n^2) time",
+     "position": 4
+    }
+   ],
+   "exam": {
+    "id": 29,
+    "subject": 29,
+    "date": "2026-12-26",
+    "notes": "Demo exam",
+    "days_remaining": 21
+   },
+   "total_minutes": 600,
+   "created_at": "2026-12-05T08:15:33.532747Z"
+  },
+  {
+   "id": 30,
+   "name": "Database Management",
+   "color": "#0ea5e9",
+   "description": "",
+   "topics": [
+    {
+     "id": 90,
+     "name": "ER Modelling",
+     "difficulty": 2,
+     "estimated_minutes": 75,
+     "notes": "Entity: a real-world object that can be distinguished from others\nAttribute: a property that describes an entity",
+     "position": 0
+    },
+    {
+     "id": 91,
+     "name": "Relational Algebra",
+     "difficulty": 4,
+     "estimated_minutes": 120,
+     "notes": "Selection: picks rows that satisfy a condition\nProjection: picks specific columns from a relation",
+     "position": 1
+    },
+    {
+     "id": 92,
+     "name": "SQL Queries and Joins",
+     "difficulty": 3,
+     "estimated_minutes": 120,
+     "notes": "INNER JOIN: returns rows with matching values in both tables\nLEFT JOIN: returns all rows from the left table plus matches from the right",
+     "position": 2
+    },
+    {
+     "id": 93,
+     "name": "Normalisation",
+     "difficulty": 4,
+     "estimated_minutes": 120,
+     "notes": "1NF: every column holds atomic values\n3NF: no non-key attribute depends on another non-key attribute",
+     "position": 3
+    },
+    {
+     "id": 94,
+     "name": "Transactions and ACID",
+     "difficulty": 4,
+     "estimated_minutes": 90,
+     "notes": "Atomicity: a transaction is all-or-nothing\nIsolation: concurrent transactions do not interfere with each other",
+     "position": 4
+    }
+   ],
+   "exam": {
+    "id": 30,
+    "subject": 30,
+    "date": "2027-01-02",
+    "notes": "Demo exam",
+    "days_remaining": 28
+   },
+   "total_minutes": 525,
+   "created_at": "2026-12-05T08:15:33.537151Z"
+  },
+  {
+   "id": 31,
+   "name": "Operating Systems",
+   "color": "#059669",
+   "description": "",
+   "topics": [
+    {
+     "id": 95,
+     "name": "Processes and Threads",
+     "difficulty": 3,
+     "estimated_minutes": 90,
+     "notes": "Process: a program in execution with its own address space\nThread: a lightweight unit of execution that shares its process memory",
+     "position": 0
+    },
+    {
+     "id": 96,
+     "name": "CPU Scheduling",
+     "difficulty": 4,
+     "estimated_minutes": 120,
+     "notes": "Round robin: each process gets a fixed time slice in turn\nSJF: runs the process with the shortest burst time first",
+     "position": 1
+    },
+    {
+     "id": 97,
+     "name": "Deadlocks",
+     "difficulty": 5,
+     "estimated_minutes": 120,
+     "notes": "Deadlock: processes wait forever for resources held by each other\nMutual exclusion: a resource can be used by only one process at a time",
+     "position": 2
+    },
+    {
+     "id": 98,
+     "name": "Memory Management and Paging",
+     "difficulty": 4,
+     "estimated_minutes": 120,
+     "notes": "Paging: divides memory into fixed-size pages and frames\nVirtual memory: lets programs use more memory than is physically installed",
+     "position": 3
+    },
+    {
+     "id": 99,
+     "name": "File Systems",
+     "difficulty": 2,
+     "estimated_minutes": 60,
+     "notes": "Inode: a structure that stores a file's metadata\nDirectory: a file that maps names to files",
+     "position": 4
+    }
+   ],
+   "exam": {
+    "id": 31,
+    "subject": 31,
+    "date": "2027-01-09",
+    "notes": "Demo exam",
+    "days_remaining": 35
+   },
+   "total_minutes": 510,
+   "created_at": "2026-12-05T08:15:33.540919Z"
+  }
+ ],
+ "availability": [
+  {
+   "id": 78,
+   "weekday": 0,
+   "weekday_name": "Monday",
+   "minutes": 120
+  },
+  {
+   "id": 79,
+   "weekday": 1,
+   "weekday_name": "Tuesday",
+   "minutes": 120
+  },
+  {
+   "id": 80,
+   "weekday": 2,
+   "weekday_name": "Wednesday",
+   "minutes": 120
+  },
+  {
+   "id": 81,
+   "weekday": 3,
+   "weekday_name": "Thursday",
+   "minutes": 120
+  },
+  {
+   "id": 82,
+   "weekday": 4,
+   "weekday_name": "Friday",
+   "minutes": 120
+  },
+  {
+   "id": 83,
+   "weekday": 5,
+   "weekday_name": "Saturday",
+   "minutes": 180
+  },
+  {
+   "id": 84,
+   "weekday": 6,
+   "weekday_name": "Sunday",
+   "minutes": 180
+  }
+ ],
+ "blocked": [],
+ "mastery": [],
+ "attempts": [],
+ "templates": [
+  {
+   "id": 2,
+   "name": "Discrete Mathematics",
+   "description": "Starter syllabus template",
+   "color": "#db2777",
+   "is_active": true,
+   "topics": [
+    {
+     "id": 5,
+     "name": "Sets and relations",
+     "difficulty": 2,
+     "estimated_minutes": 60,
+     "notes": "",
+     "position": 0
+    },
+    {
+     "id": 6,
+     "name": "Propositional logic",
+     "difficulty": 3,
+     "estimated_minutes": 75,
+     "notes": "Tautology: a statement that is always true\nContradiction: a statement that is always false",
+     "position": 1
+    },
+    {
+     "id": 7,
+     "name": "Graph theory basics",
+     "difficulty": 4,
+     "estimated_minutes": 90,
+     "notes": "",
+     "position": 2
+    },
+    {
+     "id": 8,
+     "name": "Counting and probability",
+     "difficulty": 4,
+     "estimated_minutes": 90,
+     "notes": "",
+     "position": 3
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Python Programming",
+   "description": "Starter syllabus template",
+   "color": "#7c3aed",
+   "is_active": true,
+   "topics": [
+    {
+     "id": 1,
+     "name": "Variables and data types",
+     "difficulty": 1,
+     "estimated_minutes": 45,
+     "notes": "Variable: a name bound to a value\nList: an ordered, mutable collection",
+     "position": 0
+    },
+    {
+     "id": 2,
+     "name": "Functions and modules",
+     "difficulty": 2,
+     "estimated_minutes": 60,
+     "notes": "Function: a reusable block of code\nModule: a file of Python definitions",
+     "position": 1
+    },
+    {
+     "id": 3,
+     "name": "Object-oriented programming",
+     "difficulty": 3,
+     "estimated_minutes": 90,
+     "notes": "Class: a blueprint for objects\nInheritance: a class reuses behaviour of a parent class",
+     "position": 2
+    },
+    {
+     "id": 4,
+     "name": "File handling and exceptions",
+     "difficulty": 3,
+     "estimated_minutes": 60,
+     "notes": "",
+     "position": 3
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "id": 393,
+   "topic": 88,
+   "topic_name": "Graphs and Traversals",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-05",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 394,
+   "topic": 97,
+   "topic_name": "Deadlocks",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-05",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 395,
+   "topic": 88,
+   "topic_name": "Graphs and Traversals",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-06",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 396,
+   "topic": 97,
+   "topic_name": "Deadlocks",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-06",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 397,
+   "topic": 101,
+   "topic_name": "IP Addressing and Subnetting",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-06",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 398,
+   "topic": 87,
+   "topic_name": "Trees and Binary Search Trees",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-07",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 399,
+   "topic": 101,
+   "topic_name": "IP Addressing and Subnetting",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-07",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 400,
+   "topic": 87,
+   "topic_name": "Trees and Binary Search Trees",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-08",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 401,
+   "topic": 91,
+   "topic_name": "Relational Algebra",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-08",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 402,
+   "topic": 91,
+   "topic_name": "Relational Algebra",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-09",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 403,
+   "topic": 93,
+   "topic_name": "Normalisation",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-09",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 404,
+   "topic": 93,
+   "topic_name": "Normalisation",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-10",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 405,
+   "topic": 94,
+   "topic_name": "Transactions and ACID",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-10",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 406,
+   "topic": 94,
+   "topic_name": "Transactions and ACID",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-11",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 407,
+   "topic": 96,
+   "topic_name": "CPU Scheduling",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-11",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 408,
+   "topic": 96,
+   "topic_name": "CPU Scheduling",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-12",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 409,
+   "topic": 98,
+   "topic_name": "Memory Management and Paging",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-12",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 410,
+   "topic": 103,
+   "topic_name": "Routing Algorithms",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-12",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 411,
+   "topic": 86,
+   "topic_name": "Stacks and Queues",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-13",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 412,
+   "topic": 98,
+   "topic_name": "Memory Management and Paging",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-13",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 413,
+   "topic": 103,
+   "topic_name": "Routing Algorithms",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-13",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 414,
+   "topic": 86,
+   "topic_name": "Stacks and Queues",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-14",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 415,
+   "topic": 89,
+   "topic_name": "Sorting Algorithms",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-14",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 416,
+   "topic": 89,
+   "topic_name": "Sorting Algorithms",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-15",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 417,
+   "topic": 92,
+   "topic_name": "SQL Queries and Joins",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-15",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 418,
+   "topic": 92,
+   "topic_name": "SQL Queries and Joins",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-16",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 419,
+   "topic": 95,
+   "topic_name": "Processes and Threads",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-16",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 420,
+   "topic": 85,
+   "topic_name": "Arrays and Linked Lists",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-17",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 421,
+   "topic": 102,
+   "topic_name": "Transport Layer: TCP and UDP",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-17",
+   "minutes": 90,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 422,
+   "topic": 85,
+   "topic_name": "Arrays and Linked Lists",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-18",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 423,
+   "topic": 90,
+   "topic_name": "ER Modelling",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-18",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 424,
+   "topic": 90,
+   "topic_name": "ER Modelling",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-19",
+   "minutes": 15,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 425,
+   "topic": 99,
+   "topic_name": "File Systems",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2026-12-19",
+   "minutes": 60,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 426,
+   "topic": 100,
+   "topic_name": "OSI and TCP/IP Models",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-19",
+   "minutes": 75,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 427,
+   "topic": 104,
+   "topic_name": "Application Layer: HTTP and DNS",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-19",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 428,
+   "topic": 104,
+   "topic_name": "Application Layer: HTTP and DNS",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2026-12-20",
+   "minutes": 30,
+   "kind": "study",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 429,
+   "topic": 88,
+   "topic_name": "Graphs and Traversals",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-23",
+   "minutes": 30,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 430,
+   "topic": 86,
+   "topic_name": "Stacks and Queues",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-24",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 431,
+   "topic": 87,
+   "topic_name": "Trees and Binary Search Trees",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-24",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 432,
+   "topic": 85,
+   "topic_name": "Arrays and Linked Lists",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-25",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 433,
+   "topic": 89,
+   "topic_name": "Sorting Algorithms",
+   "subject_id": 29,
+   "subject_name": "Data Structures",
+   "subject_color": "#4f46e5",
+   "date": "2026-12-25",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 434,
+   "topic": 91,
+   "topic_name": "Relational Algebra",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-30",
+   "minutes": 15,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 435,
+   "topic": 93,
+   "topic_name": "Normalisation",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-31",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 436,
+   "topic": 94,
+   "topic_name": "Transactions and ACID",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2026-12-31",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 437,
+   "topic": 90,
+   "topic_name": "ER Modelling",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2027-01-01",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 438,
+   "topic": 92,
+   "topic_name": "SQL Queries and Joins",
+   "subject_id": 30,
+   "subject_name": "Database Management",
+   "subject_color": "#0ea5e9",
+   "date": "2027-01-01",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 439,
+   "topic": 97,
+   "topic_name": "Deadlocks",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2027-01-06",
+   "minutes": 10,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 440,
+   "topic": 96,
+   "topic_name": "CPU Scheduling",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2027-01-07",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 441,
+   "topic": 98,
+   "topic_name": "Memory Management and Paging",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2027-01-07",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 442,
+   "topic": 95,
+   "topic_name": "Processes and Threads",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2027-01-08",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 443,
+   "topic": 99,
+   "topic_name": "File Systems",
+   "subject_id": 31,
+   "subject_name": "Operating Systems",
+   "subject_color": "#059669",
+   "date": "2027-01-08",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 444,
+   "topic": 101,
+   "topic_name": "IP Addressing and Subnetting",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2027-01-13",
+   "minutes": 10,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 445,
+   "topic": 102,
+   "topic_name": "Transport Layer: TCP and UDP",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2027-01-14",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 446,
+   "topic": 103,
+   "topic_name": "Routing Algorithms",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2027-01-14",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 447,
+   "topic": 100,
+   "topic_name": "OSI and TCP/IP Models",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2027-01-15",
+   "minutes": 23,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  },
+  {
+   "id": 448,
+   "topic": 104,
+   "topic_name": "Application Layer: HTTP and DNS",
+   "subject_id": 32,
+   "subject_name": "Computer Networks",
+   "subject_color": "#d97706",
+   "date": "2027-01-15",
+   "minutes": 22,
+   "kind": "revision",
+   "status": "planned",
+   "skip_source": "",
+   "completed_at": null
+  }
+ ],
+ "exams": [
+  {
+   "id": 29,
+   "subject": 29,
+   "date": "2026-12-26",
+   "notes": "Demo exam",
+   "days_remaining": 21
+  },
+  {
+   "id": 30,
+   "subject": 30,
+   "date": "2027-01-02",
+   "notes": "Demo exam",
+   "days_remaining": 28
+  },
+  {
+   "id": 31,
+   "subject": 31,
+   "date": "2027-01-09",
+   "notes": "Demo exam",
+   "days_remaining": 35
+  },
+  {
+   "id": 32,
+   "subject": 32,
+   "date": "2027-01-16",
+   "notes": "Demo exam",
+   "days_remaining": 42
+  }
+ ],
+ "today_str": "2026-12-05"
+}

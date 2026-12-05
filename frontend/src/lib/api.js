@@ -1,4 +1,5 @@
 import axios from 'axios'
+import { demoAdapter, isDemo, setDemo } from './demo'
 
 const STORAGE_KEY = 'asp.auth'
 export const API_BASE = import.meta.env.VITE_API_URL || '/api'
@@ -16,6 +17,11 @@ api.interceptors.request.use((config) => {
   if (tokens?.access && !config.skipAuth) config.headers.Authorization = `Bearer ${tokens.access}`
   return config
 })
+
+const realAdapter = api.defaults.adapter
+if (isDemo()) api.defaults.adapter = demoAdapter
+/** Switch the whole app between the real API and the read-only demo preview. */
+export function setDemoMode(on) { setDemo(on); api.defaults.adapter = on ? demoAdapter : realAdapter }
 
 let refreshing = null
 async function refreshAccess() {
